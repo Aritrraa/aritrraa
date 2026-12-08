@@ -1,21 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172" role="img" aria-label="Research Publication Card">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Research Publication Card: Crime Hotspot Prediction in Indian Districts Using Graph Attention Networks">
   <defs>
-    <linearGradient id="resBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B12"/>
-      <stop offset="100%" stop-color="#0E1627"/>
+    <linearGradient id="rpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060910"/>
+      <stop offset="100%" stop-color="#0C1424"/>
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="998" height="170" rx="12" fill="url(#resBg)" stroke="#1E3A5F" stroke-width="1.2"/>
-  <rect x="1" y="1" width="6" height="170" rx="3" fill="#38BDF8"/>
+  <rect x="1" y="1" width="998" height="188" rx="12" fill="url(#rpBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="1" y="1" width="5" height="188" rx="2.5" fill="#38BDF8"/>
 
-  <text x="28" y="32" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">CONFERENCE PUBLICATION · NOV 28-30, 2025 · KIIT AUDITORIUM · PAGE 220</text>
-  <text x="972" y="32" text-anchor="end" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">CO-AUTHORED RESEARCH</text>
+  <text x="28" y="30" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">PUBLISHED CONFERENCE PAPER  //  NOV 28-30, 2025  //  KIIT AUDITORIUM  //  PAGE 220</text>
+  <text x="972" y="30" text-anchor="end" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">CO-AUTHORED</text>
 
-  <text x="28" y="64" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700">Crime Hotspot Prediction in Indian Districts Using Graph Attention Networks</text>
-  <text x="28" y="88" fill="#94A3B8" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Proceedings of the 26th Odisha Bigyan 'O' Paribesh Congress &amp; 1st International Conference on Sustainable Green Frontiers</text>
+  <text x="28" y="62" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700">Crime Hotspot Prediction in Indian Districts Using Graph Attention Networks</text>
+  <text x="28" y="85" fill="#94A3B8" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Proceedings of the 26th Odisha Bigyan 'O' Paribesh Congress &amp; 1st International Conference on Sustainable Green Frontiers</text>
 
-  <rect x="28" y="106" width="944" height="44" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-  <text x="44" y="124" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">PAPER-REPORTED METRICS (PUBLISHED CONFERENCE PAPER ONLY — NOT INDEPENDENTLY REPRODUCED):</text>
-  <text x="44" y="141" fill="#E2E8F0" font-family="ui-monospace,Consolas,monospace" font-size="11.5">Accuracy: 98%   ·   Precision: 96%   ·   Recall: 92%   ·   F1: 94%   ·   AUC: 0.996</text>
+  <!-- 5 clean metric tiles -->
+  <rect x="28" y="104" width="180" height="50" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="42" y="125" fill="#F8FAFC" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">98%</text>
+  <text x="42" y="142" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5">REPORTED ACCURACY</text>
+
+  <rect x="219" y="104" width="180" height="50" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="233" y="125" fill="#F8FAFC" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">96%</text>
+  <text x="233" y="142" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5">REPORTED PRECISION</text>
+
+  <rect x="410" y="104" width="180" height="50" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="424" y="125" fill="#F8FAFC" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">92%</text>
+  <text x="424" y="142" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5">REPORTED RECALL</text>
+
+  <rect x="601" y="104" width="180" height="50" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="615" y="125" fill="#F8FAFC" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">94%</text>
+  <text x="615" y="142" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5">REPORTED F1 SCORE</text>
+
+  <rect x="792" y="104" width="180" height="50" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="806" y="125" fill="#F8FAFC" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">0.996</text>
+  <text x="806" y="142" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5">REPORTED AUC</text>
+
+  <text x="28" y="174" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="9.5">METRICS ATTRIBUTED TO PUBLISHED PAPER (NOT INDEPENDENTLY REPRODUCED IN REPOS · UNRELATED TO CREDIT CARD GCN PROJECT)</text>
 </svg>
