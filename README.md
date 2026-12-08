@@ -7,7 +7,7 @@
   <br/>
   <a href="https://github.com/Aritrraa"><strong>GitHub</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/aritra-das-a180b4251/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://aritraportfolio1.netlify.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://aritra-five.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="mailto:aritradas405@gmail.com"><strong>Email</strong></a>
 </p>
 
@@ -208,6 +208,6 @@ Projects are ordered intentionally by architectural depth and scope, with explic
 <p>
   <strong>GitHub:</strong> <a href="https://github.com/Aritrraa">github.com/Aritrraa</a><br/>
   <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aritra-das-a180b4251/">linkedin.com/in/aritra-das-a180b4251</a><br/>
-  <strong>Portfolio:</strong> <a href="https://aritraportfolio1.netlify.app/">aritraportfolio1.netlify.app</a><br/>
+  <strong>Portfolio:</strong> <a href="https://aritra-five.vercel.app/">aritra-five.vercel.app</a><br/>
   <strong>Email:</strong> <a href="mailto:aritradas405@gmail.com">aritradas405@gmail.com</a>
 </p>
