@@ -42,34 +42,34 @@
 
   <!-- Right-side calm architectural systems topology (meaningful progression motif + static fallback) -->
   <g transform="translate(0, 4)">
-    <rect x="708" y="42" width="248" height="176" rx="10" fill="#080E1A" fill-opacity="0.75" stroke="#17243A" stroke-width="1"/>
-    <text x="726" y="64" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="9.5" letter-spacing="1.2">ARCHITECTURE TRAJECTORY</text>
-    <line x1="726" y1="73" x2="938" y2="73" stroke="#17243A" stroke-width="1"/>
+    <rect x="726" y="42" width="232" height="176" rx="10" fill="#080E1A" fill-opacity="0.75" stroke="#17243A" stroke-width="1"/>
+    <text x="742" y="64" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="9" letter-spacing="1.1">ARCHITECTURE TRAJECTORY</text>
+    <line x1="742" y1="73" x2="942" y2="73" stroke="#17243A" stroke-width="1"/>
 
     <!-- Node edges -->
-    <path d="M 744 108 L 832 108 L 920 108" fill="none" stroke="#1E3A5F" stroke-width="1.4"/>
-    <path d="M 744 168 L 832 138 L 920 168" fill="none" stroke="#17243A" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="M 760 108 L 842 108 L 924 108" fill="none" stroke="#1E3A5F" stroke-width="1.4"/>
+    <path d="M 760 168 L 842 138 L 924 168" fill="none" stroke="#17243A" stroke-width="1.2" stroke-dasharray="3 3"/>
 
     <!-- Single calm packet traversal with static node clarity -->
     <circle class="rm-anim" r="2.8" fill="#38BDF8" opacity="0.9">
-      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 744 108 L 832 108 L 920 108"/>
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 760 108 L 842 108 L 924 108"/>
     </circle>
 
     <!-- Nodes -->
-    <circle cx="744" cy="108" r="7" fill="#0B1220" stroke="#38BDF8" stroke-width="1.8"/>
-    <circle cx="832" cy="108" r="7" fill="#0B1220" stroke="#0EA5E9" stroke-width="1.8"/>
-    <circle cx="920" cy="108" r="7" fill="#0B1220" stroke="#6366F1" stroke-width="1.8"/>
-    <circle cx="744" cy="168" r="5" fill="#0B1220" stroke="#2563EB" stroke-width="1.4"/>
-    <circle cx="832" cy="138" r="5" fill="#0B1220" stroke="#38BDF8" stroke-width="1.4"/>
-    <circle cx="920" cy="168" r="5" fill="#0B1220" stroke="#4F46E5" stroke-width="1.4"/>
+    <circle cx="760" cy="108" r="7" fill="#0B1220" stroke="#38BDF8" stroke-width="1.8"/>
+    <circle cx="842" cy="108" r="7" fill="#0B1220" stroke="#0EA5E9" stroke-width="1.8"/>
+    <circle cx="924" cy="108" r="7" fill="#0B1220" stroke="#6366F1" stroke-width="1.8"/>
+    <circle cx="760" cy="168" r="5" fill="#0B1220" stroke="#2563EB" stroke-width="1.4"/>
+    <circle cx="842" cy="138" r="5" fill="#0B1220" stroke="#38BDF8" stroke-width="1.4"/>
+    <circle cx="924" cy="168" r="5" fill="#0B1220" stroke="#4F46E5" stroke-width="1.4"/>
 
-    <text x="744" y="93" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="9">PYTHON</text>
-    <text x="832" y="93" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9">JAVA</text>
-    <text x="920" y="93" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace,Consolas,monospace" font-size="9">INFRA</text>
+    <text x="760" y="93" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="8.8">PYTHON</text>
+    <text x="842" y="93" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="8.8">JAVA</text>
+    <text x="924" y="93" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace,Consolas,monospace" font-size="8.8">INFRA</text>
 
-    <text x="744" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">APIs</text>
-    <text x="832" y="156" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">RAG</text>
-    <text x="920" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">AI PLAT</text>
+    <text x="760" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">APIs</text>
+    <text x="842" y="156" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">RAG</text>
+    <text x="924" y="188" text-anchor="middle" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="8.5">AI PLAT</text>
   </g>
 
   <!-- Main Display Identity -->
@@ -82,7 +82,7 @@
   <text x="44" y="154" fill="#38BDF8" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0.25">Full-Stack AI Developer  ·  Python Backend Engineering  ·  AI Systems  ·  Java &amp; DSA</text>
 
   <!-- Concise Architectural Subhead -->
-  <text x="44" y="186" fill="#CBD5E1" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13.5">Building FastAPI, RAG &amp; multi-agent systems today — expanding into Java backend, cloud &amp; distributed systems.</text>
+  <text x="44" y="186" fill="#CBD5E1" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.6">Building FastAPI, RAG &amp; multi-agent systems today — expanding into Java backend, cloud &amp; distributed systems.</text>
 
   <!-- Clean Bottom Spec Strip -->
   <line x1="44" y1="210" x2="668" y2="210" stroke="#17243A" stroke-width="1"/>
