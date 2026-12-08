@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-label="Career Direction and Engineering Roadmap">
+  <defs>
+    <linearGradient id="rmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="100%" stop-color="#0D1525"/>
+    </linearGradient>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="274" rx="12" fill="url(#rmBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.2">ENGINEERING DIRECTION &amp; 2-3 YEAR ROADMAP</text>
+  <text x="968" y="34" text-anchor="end" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11">CURRENT FOUNDATION -&gt; AI PLATFORM INFRASTRUCTURE</text>
+
+  <!-- Timeline rail & animated progress marker -->
+  <line x1="138" y1="58" x2="862" y2="58" stroke="#1E293B" stroke-width="2.5"/>
+  <line x1="138" y1="58" x2="862" y2="58" stroke="url(#railGrad)" stroke-width="1.5" opacity="0.65"/>
+  <circle cx="138" cy="58" r="5" fill="#38BDF8"/>
+  <circle cx="379" cy="58" r="5" fill="#0EA5E9"/>
+  <circle cx="621" cy="58" r="5" fill="#3B82F6"/>
+  <circle cx="862" cy="58" r="5" fill="#818CF8"/>
+  <circle cy="58" r="4" fill="#F8FAFC">
+    <animate attributeName="cx" values="138;862" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 01 -->
+  <rect x="30" y="76" width="218" height="174" rx="10" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.3"/>
+  <rect x="44" y="90" width="64" height="18" rx="9" fill="#0C4A6E"/>
+  <text x="76" y="102.5" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700">ACTIVE</text>
+  <text x="116" y="103" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">STAGE 01</text>
+  <text x="44" y="128" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700">Current Foundation</text>
+  <text x="44" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Python, FastAPI &amp; Django</text>
+  <text x="44" y="172" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· React, Vite &amp; PostgreSQL</text>
+  <text x="44" y="192" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Hybrid RAG &amp; LangGraph</text>
+  <text x="44" y="212" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Async Multi-Agent APIs</text>
+  <text x="44" y="236" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10">Verified in public repos</text>
+
+  <!-- Stage 02 -->
+  <rect x="270" y="76" width="218" height="174" rx="10" fill="#0F172A" stroke="#1D4ED8" stroke-width="1.2"/>
+  <rect x="284" y="90" width="76" height="18" rx="9" fill="#172554"/>
+  <text x="322" y="102.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700">BUILDING</text>
+  <text x="368" y="103" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">STAGE 02</text>
+  <text x="284" y="128" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700">Java Backend Track</text>
+  <text x="284" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Java, OOP &amp; Collections</text>
+  <text x="284" y="172" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· DSA &amp; Problem Solving</text>
+  <text x="284" y="192" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Spring Boot &amp; Auth</text>
+  <text x="284" y="212" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· SQL Indexing &amp; Patterns</text>
+  <text x="284" y="236" fill="#93C5FD" font-family="ui-monospace,Consolas,monospace" font-size="10">Primary learning focus</text>
+
+  <!-- Stage 03 -->
+  <rect x="510" y="76" width="218" height="174" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <rect x="524" y="90" width="72" height="18" rx="9" fill="#1E293B"/>
+  <text x="560" y="102.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700">NEXT UP</text>
+  <text x="604" y="103" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">STAGE 03</text>
+  <text x="524" y="128" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700">Cloud &amp; Distributed</text>
+  <text x="524" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Linux, OS &amp; Networking</text>
+  <text x="524" y="172" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· AWS, Docker &amp; CI/CD</text>
+  <text x="524" y="192" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Kubernetes &amp; Terraform</text>
+  <text x="524" y="212" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Kafka, Caching &amp; Scale</text>
+  <text x="524" y="236" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="10">Infrastructure sequence</text>
+
+  <!-- Stage 04 -->
+  <rect x="750" y="76" width="220" height="174" rx="10" fill="#0F172A" stroke="#4F46E5" stroke-width="1.2"/>
+  <rect x="764" y="90" width="84" height="18" rx="9" fill="#1E1B4B"/>
+  <text x="806" y="102.5" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700">LONG-TERM</text>
+  <text x="856" y="103" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">STAGE 04</text>
+  <text x="764" y="128" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700">AI Platform Infra</text>
+  <text x="764" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· LLM Serving &amp; Routing</text>
+  <text x="764" y="172" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Scalable Vector &amp; RAG</text>
+  <text x="764" y="192" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Agent Orchestration Infra</text>
+  <text x="764" y="212" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">· Observability &amp; Pipelines</text>
+  <text x="764" y="236" fill="#A5B4FC" font-family="ui-monospace,Consolas,monospace" font-size="10">2-3 year specialization</text>
+</svg>

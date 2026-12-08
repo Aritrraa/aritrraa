@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-label="Systems and AI Engineering Ecosystem Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="234" rx="12" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="32" y="34" fill="#E2E8F0" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.2">SYSTEMS &amp; AI ENGINEERING ARCHITECTURE</text>
+  <text x="968" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="11">END-TO-END PRODUCTION DESIGN PATTERN</text>
+
+  <!-- Animated flow connectors between columns -->
+  <line x1="246" y1="130" x2="274" y2="130" stroke="#38BDF8" stroke-width="1.8"/>
+  <polygon points="274,130 267,126 267,134" fill="#38BDF8"/>
+  <line x1="486" y1="130" x2="514" y2="130" stroke="#38BDF8" stroke-width="1.8"/>
+  <polygon points="514,130 507,126 507,134" fill="#38BDF8"/>
+  <line x1="726" y1="130" x2="754" y2="130" stroke="#38BDF8" stroke-width="1.8"/>
+  <polygon points="754,130 747,126 747,134" fill="#38BDF8"/>
+  <circle cy="130" r="3" fill="#7DD3FC">
+    <animate attributeName="cx" values="246;274" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="130" r="3" fill="#7DD3FC">
+    <animate attributeName="cx" values="486;514" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="130" r="3" fill="#7DD3FC">
+    <animate attributeName="cx" values="726;754" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Column 1 -->
+  <rect x="30" y="54" width="216" height="154" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="46" y="78" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">01 // INTERFACE LAYER</text>
+  <line x1="46" y1="88" x2="230" y2="88" stroke="#1E293B" stroke-width="1"/>
+  <text x="46" y="110" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">React · Vite · Tailwind</text>
+  <text x="46" y="132" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">Leaflet Geo Visualization</text>
+  <text x="46" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">WebSockets &amp; SSE Streams</text>
+  <text x="46" y="186" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">Local: TypeScript, Zustand</text>
+
+  <!-- Column 2 -->
+  <rect x="274" y="54" width="212" height="154" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="290" y="78" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">02 // BACKEND &amp; AUTH</text>
+  <line x1="290" y1="88" x2="470" y2="88" stroke="#1E293B" stroke-width="1"/>
+  <text x="290" y="110" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">FastAPI · Django · Flask</text>
+  <text x="290" y="132" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">JWT · RBAC / ABAC Guards</text>
+  <text x="290" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">SQLAlchemy · Pydantic</text>
+  <text x="290" y="186" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">Next: Java &amp; Spring Boot</text>
+
+  <!-- Column 3 -->
+  <rect x="514" y="54" width="212" height="154" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="530" y="78" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">03 // AI &amp; RETRIEVAL</text>
+  <line x1="530" y1="88" x2="710" y2="88" stroke="#1E293B" stroke-width="1"/>
+  <text x="530" y="110" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">Async Agents &amp; LangGraph</text>
+  <text x="530" y="132" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">Hybrid BM25 + Vector Search</text>
+  <text x="530" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">LlamaIndex &amp; NetworkX KG</text>
+  <text x="530" y="186" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">Groq · Gemini · OpenAI API</text>
+
+  <!-- Column 4 -->
+  <rect x="754" y="54" width="216" height="154" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="770" y="78" fill="#38BDF8" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">04 // DATA &amp; DELIVERY</text>
+  <line x1="770" y1="88" x2="954" y2="88" stroke="#1E293B" stroke-width="1"/>
+  <text x="770" y="110" fill="#F8FAFC" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">PostgreSQL · pgvector</text>
+  <text x="770" y="132" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">ChromaDB · Alembic · Docker</text>
+  <text x="770" y="152" fill="#CBD5E1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">Pytest · Ruff · GitHub CI</text>
+  <text x="770" y="186" fill="#64748B" font-family="ui-monospace,Consolas,monospace" font-size="10">Future: AWS · K8s · Kafka</text>
+</svg>
